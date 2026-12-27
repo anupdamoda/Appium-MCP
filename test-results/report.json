@@ -1,0 +1,23 @@
+{
+  "suite": "Appium login and registration page UI checks",
+  "startedAt": "2026-12-22T05:53:32.650Z",
+  "finishedAt": "2026-12-22T05:54:48.731Z",
+  "durationMs": 76081,
+  "passed": 1,
+  "failed": 1,
+  "results": [
+    {
+      "name": "Login page displays required controls",
+      "status": "passed",
+      "durationMs": 31796,
+      "video": "login-page.mp4"
+    },
+    {
+      "name": "Registration page displays required controls and OTP notice",
+      "status": "failed",
+      "durationMs": 17959,
+      "video": "registration-page.mp4",
+      "error": "element click intercepted: WebDriverError: element click intercepted: Element is not clickable at point (205, 2088)\n  (Session info: chrome=149.0.7827.5) when running \"element/f.66E5F87A389A1DC79E9CD94B24D33154.d.62AD24DA917A35C8FB1C90197156F843.e.48/click\" with method \"POST\"\n    at FetchRequest._request (file:///C:/Users/aceau/Appium-MCP/node_modules/webdriver/build/node.js:2316:19)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async Element.wrapCommandFn (file:///C:/Users/aceau/Appium-MCP/node_modules/@wdio/utils/build/index.js:1100:23)\n    at async Element.wrapCommandFn (file:///C:/Users/aceau/Appium-MCP/node_modules/@wdio/utils/build/index.js:1100:23)\n    at async Element.elementErrorHandlerCallbackFn (file:///C:/Users/aceau/Appium-MCP/node_modules/webdriverio/build/node.js:10494:24)\n    at async Element.wrapCommandFn (file:///C:/Users/aceau/Appium-MCP/node_modules/@wdio/utils/build/index.js:1100:23)\n    at async Element.wrapCommandFn (file:///C:/Users/aceau/Appium-MCP/node_modules/@wdio/utils/build/index.js:1100:23)\n    at async Element.elementErrorHandlerCallbackFn (file:///C:/Users/aceau/Appium-MCP/node_modules/webdriverio/build/node.js:10494:24)\n    at async Element.wrapCommandFn (file:///C:/Users/aceau/Appium-MCP/node_modules/@wdio/utils/build/index.js:1100:23)\n    at async openPageFromHome (C:\\Users\\aceau\\Appium-MCP\\appium-test.js:51:3)"
+    }
+  ]
+}
